@@ -1,4 +1,4 @@
-> Fork changes: the owner's fork of [xdoofy92/ChestCounter](https://github.com/xdoofy92/ChestCounter), with teammate tracking and optional replay archiving.
+> Fork changes: xBambooz fork of [xdoofy92/ChestCounter](https://github.com/xdoofy92/ChestCounter), with teammate tracking and optional replay archiving.
 
 <div align="center">
 

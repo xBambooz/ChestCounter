@@ -1,4 +1,4 @@
-> Cambios del fork: fork de the owner de [xdoofy92/ChestCounter](https://github.com/xdoofy92/ChestCounter), con seguimiento de compañeros y archivo opcional de replays.
+> Cambios del fork: fork de xBambooz de [xdoofy92/ChestCounter](https://github.com/xdoofy92/ChestCounter), con seguimiento de compañeros y archivo opcional de replays.
 
 <div align="center">
 
